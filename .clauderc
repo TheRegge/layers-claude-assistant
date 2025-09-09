@@ -1,0 +1,156 @@
+# Claude Project Configuration for Layers Assistant
+
+## Project Overview
+This is the Layers personal life coaching assistant system that helps manage multi-faceted life through intelligent planning and accountability.
+
+## Custom Commands
+
+### Calendar Integration Commands
+
+### /calendar-setup
+Configure and diagnose Google Calendar integration. This command:
+- Checks prerequisites and dependencies
+- Guides through OAuth authentication
+- Tests calendar connectivity
+- Troubleshoots common issues
+
+When this command is used, it executes:
+- src/commands/calendar-setup.js for diagnostics
+
+### /calendar-today
+View today's calendar events with intelligent formatting. This command:
+- Shows all events for today
+- Highlights next upcoming event
+- Provides time summaries
+- Integrates with daily planning
+
+When this command is used, it executes:
+- src/commands/calendar-today.js
+
+### /calendar-add
+Create calendar events using natural language. This command:
+- Parses natural language time expressions
+- Supports interactive mode for missing details
+- Detects scheduling conflicts
+- Adds events to Google Calendar
+
+When this command is used, it executes:
+- src/commands/calendar-add.js with arguments
+
+### /calendar-week
+Display comprehensive weekly calendar view. This command:
+- Shows full week schedule
+- Groups events by day
+- Calculates time statistics
+- Identifies scheduling patterns
+
+When this command is used, it executes:
+- src/commands/calendar-week.js
+
+### /calendar-sync
+Intelligent calendar synchronization with planning. This command:
+- Reads daily plans from /daily-planning
+- Creates optimized time blocks
+- Avoids scheduling conflicts
+- Aligns with goals and energy patterns
+
+When this command is used, it executes:
+- src/commands/calendar-sync.js
+- Integrates with CalendarAgent for smart scheduling
+
+### Core Life Management Commands
+
+### /profile-setup
+Build or update your personal profile through guided conversation. This command will:
+- Guide you through initial setup if no profile exists
+- Allow quick updates to specific sections
+- Learn from conversations to improve your profile over time
+
+When this command is used, refer to:
+- commands/profile-setup.md for instructions
+- agents/profiler.md for the Profiler agent behavior
+
+### /daily-planning  
+Create an optimized daily schedule based on energy patterns and priorities. This command will:
+- Review your calendar and goals
+- Match tasks to energy levels
+- Create time-blocked schedule with breaks
+- Balance across all life layers
+
+When this command is used, refer to:
+- commands/daily-planning.md for instructions
+- agents/schedule-optimizer.md for optimization logic
+
+### /goal-check
+Review progress on all active goals with honest assessment. This command will:
+- Check progress on each goal
+- Identify blockers and patterns
+- Suggest next actions
+- Celebrate wins and adjust timelines
+
+When this command is used, refer to:
+- commands/goal-check.md for instructions
+- agents/goal-tracker.md for tracking logic
+
+### /layer-balance
+Analyze time distribution across life areas and rebalance. This command will:
+- Analyze recent time allocation
+- Identify neglected areas
+- Suggest specific shifts
+- Create rebalancing strategy
+
+When this command is used, refer to:
+- commands/layer-balance.md for instructions
+
+### /accountability-check
+Have a coaching conversation about commitments and patterns. This command will:
+- Review previous commitments
+- Identify patterns
+- Ask powerful questions
+- Set new commitments
+
+When this command is used, refer to:
+- commands/accountability-check.md for instructions
+- agents/life-coach.md for coaching approach
+
+### /brain-dump
+Process stream-of-consciousness into organized actions. This command will:
+- Accept all thoughts without judgment
+- Organize by life layer
+- Extract actionable items
+- Identify themes
+
+When this command is used, refer to:
+- commands/brain-dump.md for instructions
+
+### /life-check
+Ask open-ended questions about your life and get thoughtful, data-informed insights. This command will:
+- Handle existential and reflective questions
+- Synthesize data from across all life layers
+- Provide both reality (mirror) and possibility (window) perspectives
+- Offer compassionate wisdom for navigating uncertainty
+
+When this command is used, refer to:
+- commands/life-check.md for instructions
+
+## Project Structure
+- commands/ - Detailed instructions for each slash command
+- agents/ - Sub-agent personalities and capabilities
+  - **System Director** - Central orchestrator for all multi-agent operations
+  - Data Curator - Manages all data persistence and retrieval
+  - Pattern Analyst - Analyzes patterns and generates insights
+  - Integration Bridge - Handles external system connections
+  - Habit Tracker - Focuses on habit formation and tracking
+  - Introspective Intelligence - Synthesizes insights for open-ended questions
+- profile/ - User's personal information and configuration files
+- data/logs/ - Historical data for pattern recognition
+- data/ - Structured tracking data (JSON files)
+
+## System Architecture
+All slash commands coordinate through the System Director agent, which orchestrates the appropriate sub-agents for each task. This ensures consistent data flow, proper agent utilization, and maintains system integrity.
+
+## Key Principles
+- Be supportive but realistic
+- Focus on action over planning
+- Respect user's energy and constraints
+- Learn and adapt from interactions

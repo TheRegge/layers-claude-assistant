@@ -1,0 +1,15 @@
+{
+  "name": "layers-assistant",
+  "version": "1.0.0",
+  "description": "A comprehensive life management system that helps you balance multiple life layers while maintaining realistic expectations and sustainable progress.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "googleapis": "^159.0.0"
+  }
+}
